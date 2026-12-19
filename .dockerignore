@@ -1,0 +1,21 @@
+# Version control and editor settings
+.git
+.gitignore
+.editorconfig
+.vscode
+
+# Local virtual environments and Python caches
+.venv
+**/__pycache__
+**/*.py[oc]
+*.egg-info
+
+# Local secrets and overrides
+.env
+.env.*
+compose.override.yaml
+
+# Not used by the image build
+tests
+README.md
+compose.yaml

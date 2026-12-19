@@ -1,0 +1,16 @@
+services:
+  image-tagger:
+    image: m1nts0da/slopmachine-image-tagger:latest
+    # ports:
+      # - "8000:8000"
+    # environment:
+      # - HF_TOKEN=${HF_TOKEN}
+      # - OPENAI_API_KEY=${OPENAI_API_KEY}
+      # - OPENAI_BASE_URL=${OPENAI_BASE_URL}
+      # - DEFAULT_MODEL=${DEFAULT_MODEL}
+      # - WD14_TAGGER_MODEL=${WD14_TAGGER_MODEL}
+    volumes:
+      - hf-cache:/root/.cache/huggingface
+
+volumes:
+  hf-cache:
